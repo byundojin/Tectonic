@@ -1,0 +1,17 @@
+[project]
+name = "tectonic-infra"
+version = "0.1.0"
+description = "Tectonic Organt 런타임 인프라"
+requires-python = ">=3.11"
+dependencies = [
+    "discord.py>=2.3.2",
+    "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["botrunner*", "supervisor*"]

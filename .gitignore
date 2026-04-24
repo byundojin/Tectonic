@@ -1,0 +1,30 @@
+# Organt 비밀 (각 Organt별 .env)
+organts/*/.env
+
+# Organt 런타임 산출물 (persona·config·archive·memory 등 나머지 slot은 기본 커밋)
+organts/*/session_id.txt
+organts/*/recent_context*.jsonl
+
+# 공통 작업공간 (팀 저장소 clone·임시 파일)
+workspace/
+
+# 로그
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

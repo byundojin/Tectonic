@@ -1,0 +1,12 @@
+organt_name = "Shoham"
+display_name = "인터랙티브 엔지니어"
+role_mentions = ["@인터랙티브 엔지니어", "@엔지니어", "@engineer", "@Shoham"]
+claude_timeout_sec = 600
+event_queue_maxsize = 10
+
+# workspace_path 미지정 시 tectonic.toml 의 runtime.workspace_dir 사용
+
+[claude]
+# model = "sonnet"
+# max_turns = 30
+# permission_mode = "acceptEdits"

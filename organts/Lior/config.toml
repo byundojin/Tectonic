@@ -1,0 +1,18 @@
+organt_name = "Lior"
+display_name = "편집장"
+role_mentions = ["@편집장", "@editor", "@Lior"]
+claude_timeout_sec = 600
+event_queue_maxsize = 10
+
+# workspace_path 미지정 시 tectonic.toml 의 runtime.workspace_dir ("workspace") 사용
+
+[claude]
+# 모델: "opus" / "sonnet" / "haiku" 또는 정식 모델 id (예: "claude-opus-4-7")
+# 미지정 시 Claude Code CLI 기본 모델
+# model = "sonnet"
+
+# max_turns: 한 Claude 호출 내부 turn 상한. 미지정 시 CLI 기본
+# max_turns = 30
+
+# permission_mode: "acceptEdits" (기본) / "default" / "bypassPermissions"
+# permission_mode = "acceptEdits"

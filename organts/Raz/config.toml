@@ -1,0 +1,12 @@
+organt_name = "Raz"
+display_name = "리서처-라이터"
+role_mentions = ["@리서처-라이터", "@리서처", "@researcher", "@writer", "@Raz"]
+claude_timeout_sec = 600
+event_queue_maxsize = 10
+
+# workspace_path 미지정 시 tectonic.toml 의 runtime.workspace_dir 사용
+
+[claude]
+# model = "sonnet"
+# max_turns = 30
+# permission_mode = "acceptEdits"

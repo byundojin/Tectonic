@@ -1,0 +1,19 @@
+# Tectonic 팀 공용 설정
+#
+# 팀 전체가 공유하는 non-secret 설정. 커밋 대상.
+# 비밀(각 Organt의 Discord·GitHub 토큰)은 organts/{name}/.env 에 있음.
+
+[team]
+# 팀이 쓰는 Discord 서버
+discord_guild_id = ""
+
+# 팀 저장소 (GitHub)
+github_repo_owner = ""
+github_repo_name = "tectonic-editorial"
+
+[runtime]
+log_level = "INFO"
+
+# 공통 작업공간. Claude CLI가 cwd로 쓰는 기본 경로.
+# 후속: 이 아래에 tectonic-editorial/ 이 clone됨 (팀 저장소 작업 트리).
+workspace_dir = "workspace"
